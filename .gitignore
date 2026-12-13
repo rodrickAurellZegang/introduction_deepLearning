@@ -1,2 +1,6 @@
 TP1/data/
 TP2/data/
+__pycache__/
+TP2/data/
+*.pth
+.DS_Store
