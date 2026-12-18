@@ -1,0 +1,13 @@
+Job 63232 on starfighter-slurm-node-03-1 | args: alexnet 20000 10
+Chargement d'ImageNet...
+Modèle alexnet initialisé avec 61,100,840 paramètres.
+Epoch [1/10] | Train Loss: 6.9080 (Acc: 0.0010) | Val Loss: 6.9052 (Acc: 0.0006)
+Epoch [2/10] | Train Loss: 6.8812 (Acc: 0.0014) | Val Loss: 6.8763 (Acc: 0.0016)
+Epoch [3/10] | Train Loss: 6.8167 (Acc: 0.0015) | Val Loss: 6.8302 (Acc: 0.0010)
+Epoch [4/10] | Train Loss: 6.7698 (Acc: 0.0025) | Val Loss: 6.7761 (Acc: 0.0030)
+Epoch [5/10] | Train Loss: 6.7084 (Acc: 0.0034) | Val Loss: 6.7195 (Acc: 0.0034)
+Epoch [6/10] | Train Loss: 6.6298 (Acc: 0.0040) | Val Loss: 6.6468 (Acc: 0.0046)
+Epoch [7/10] | Train Loss: 6.5422 (Acc: 0.0049) | Val Loss: 6.6703 (Acc: 0.0048)
+Epoch [8/10] | Train Loss: 6.4560 (Acc: 0.0083) | Val Loss: 6.5304 (Acc: 0.0112)
+Epoch [9/10] | Train Loss: 6.3835 (Acc: 0.0086) | Val Loss: 6.4596 (Acc: 0.0114)
+Epoch [10/10] | Train Loss: 6.3064 (Acc: 0.0100) | Val Loss: 6.3948 (Acc: 0.0124)

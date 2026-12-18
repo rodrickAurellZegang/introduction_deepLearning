@@ -1,0 +1,13 @@
+Job 63231 on starfighter-slurm-node-02-1 | args: mlp 20000 10
+Chargement d'ImageNet...
+Modèle mlp initialisé avec 39,897,320 paramètres.
+Epoch [1/10] | Train Loss: 7.2025 (Acc: 0.0018) | Val Loss: 7.0022 (Acc: 0.0010)
+Epoch [2/10] | Train Loss: 6.9614 (Acc: 0.0014) | Val Loss: 6.9655 (Acc: 0.0010)
+Epoch [3/10] | Train Loss: 6.9334 (Acc: 0.0019) | Val Loss: 6.9413 (Acc: 0.0008)
+Epoch [4/10] | Train Loss: 6.9183 (Acc: 0.0023) | Val Loss: 6.9386 (Acc: 0.0018)
+Epoch [5/10] | Train Loss: 6.9057 (Acc: 0.0022) | Val Loss: 6.9400 (Acc: 0.0018)
+Epoch [6/10] | Train Loss: 6.8889 (Acc: 0.0032) | Val Loss: 6.9279 (Acc: 0.0024)
+Epoch [7/10] | Train Loss: 6.8662 (Acc: 0.0037) | Val Loss: 6.9249 (Acc: 0.0038)
+Epoch [8/10] | Train Loss: 6.8442 (Acc: 0.0043) | Val Loss: 6.8923 (Acc: 0.0028)
+Epoch [9/10] | Train Loss: 6.8174 (Acc: 0.0053) | Val Loss: 6.8939 (Acc: 0.0044)
+Epoch [10/10] | Train Loss: 6.7933 (Acc: 0.0056) | Val Loss: 6.8794 (Acc: 0.0034)
